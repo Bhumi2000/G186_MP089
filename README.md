@@ -13,7 +13,7 @@
 |---|---|
 | Samarth | S24CSEU2311 |
 | Bhumika Sharma | S24CSEU2310 |
-| Anany | S24CSEU2309 |
+| Anany Dixit | S24CSEU2309 |
 
 ## Project Overview
 
